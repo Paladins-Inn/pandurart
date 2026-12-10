@@ -19,12 +19,13 @@ package de.paladinsinn.pandurart.domain.api.events;
 
 
 import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
+import de.paladinsinn.pandurart.domain.api.HasAnnotations;
 import de.paladinsinn.pandurart.domain.api.HasDisplayText;
 import de.paladinsinn.pandurart.domain.api.HasEtag;
 import de.paladinsinn.pandurart.domain.api.HasId;
+import de.paladinsinn.pandurart.domain.api.HasLabels;
 import de.paladinsinn.pandurart.domain.api.HasOwner;
 import de.paladinsinn.pandurart.domain.api.HasVersion;
-import de.paladinsinn.pandurart.domain.api.integrations.IsImportable;
 import de.paladinsinn.pandurart.domain.api.locations.PhysicalAddress;
 import de.paladinsinn.pandurart.domain.api.locations.WebLocation;
 import de.paladinsinn.pandurart.domain.api.time.Timed;
@@ -41,7 +42,8 @@ import java.util.Set;
  * @since 2025-10-03
  */
 @JsonDeserialize(as = EventImpl.class)
-public interface Event extends HasId, HasVersion, HasDisplayText, HasOwner, Timed, HasEtag, IsImportable {
+public interface Event extends HasId, HasVersion, HasDisplayText, HasOwner, HasLabels,
+                               HasAnnotations, Timed, HasEtag {
   
   /**
    * @return The description of the event.
@@ -65,14 +67,10 @@ public interface Event extends HasId, HasVersion, HasDisplayText, HasOwner, Time
    */
   Set<WebLocation> getWebLocations();
   
+  /**
+   * @return TRUE when the event is phisical, FALSE otherwise.
+   */
   default boolean isPhysical() {
     return !getLocations().isEmpty();
   }
-  
-  /**
-   * @return The labels of the event.
-   */
-  @NotNull(message = "The labels set must be valid.")
-  @Size(max = 100, message = "The labels set must not exceed {max} elements.")
-  Set<String> getLabels();
 }

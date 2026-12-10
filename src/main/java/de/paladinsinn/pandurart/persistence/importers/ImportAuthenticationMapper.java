@@ -18,7 +18,6 @@
 package de.paladinsinn.pandurart.persistence.importers;
 
 
-import de.paladinsinn.pandurart.domain.api.integrations.ImporterAuthentication;
 import de.paladinsinn.pandurart.domain.model.importers.RefreshTokenAuthentication;
 import de.paladinsinn.pandurart.domain.model.importers.UsernameAndPasswordAuthentication;
 import org.mapstruct.Mapper;

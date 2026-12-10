@@ -23,6 +23,7 @@ import de.paladinsinn.pandurart.domain.api.HasId;
 import de.paladinsinn.pandurart.domain.api.HasOwner;
 import de.paladinsinn.pandurart.domain.api.HasVersion;
 import java.io.Serializable;
+import java.util.Set;
 
 /**
  *
@@ -31,4 +32,5 @@ import java.io.Serializable;
  * @since 2025-10-03
  */
 public interface Location extends HasId, HasVersion, HasDisplayText, HasOwner, Serializable {
+  Set<Location> getChildren();
 }

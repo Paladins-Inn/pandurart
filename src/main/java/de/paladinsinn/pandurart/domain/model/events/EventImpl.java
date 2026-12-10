@@ -22,13 +22,12 @@ import de.paladinsinn.pandurart.domain.api.events.Event;
 import de.paladinsinn.pandurart.domain.api.locations.PhysicalAddress;
 import de.paladinsinn.pandurart.domain.api.locations.WebLocation;
 import de.paladinsinn.pandurart.domain.api.time.TimeSpec;
-import de.paladinsinn.pandurart.domain.model.AbstractImportableModelBase;
+import de.paladinsinn.pandurart.domain.model.AbstractModelBase;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import java.io.Serial;
 import java.util.HashSet;
-import java.util.Optional;
 import java.util.Set;
 import jakarta.annotation.Nullable;
 import lombok.AllArgsConstructor;
@@ -82,7 +81,7 @@ import org.eclipse.microprofile.openapi.annotations.media.Schema;
 @Getter
 @ToString(callSuper = true, onlyExplicitlyIncluded = true)
 @EqualsAndHashCode(callSuper = true, onlyExplicitlyIncluded = true)
-public class EventImpl extends AbstractImportableModelBase implements Event {
+public class EventImpl extends AbstractModelBase implements Event {
   @Serial
   private static final long serialVersionUID = 1L;
   
@@ -156,9 +155,4 @@ public class EventImpl extends AbstractImportableModelBase implements Event {
   
   @Builder.Default
   private Set<WebLocation> webLocations = new HashSet<>(1);
-  
-  @Override
-  public Optional<String> getExternalId() {
-    return Optional.ofNullable(externalId);
-  }
 }

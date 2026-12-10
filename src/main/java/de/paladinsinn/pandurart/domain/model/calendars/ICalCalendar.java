@@ -21,7 +21,6 @@ package de.paladinsinn.pandurart.domain.model.calendars;
 import de.paladinsinn.pandurart.domain.api.calendars.Calendar;
 import de.paladinsinn.pandurart.domain.api.calendars.CalendarType;
 import de.paladinsinn.pandurart.domain.api.calendars.SyncSuccess;
-import de.paladinsinn.pandurart.domain.api.integrations.ImporterAuthentication;
 import de.paladinsinn.pandurart.domain.model.AbstractModelBase;
 import java.io.Serial;
 import java.time.OffsetDateTime;

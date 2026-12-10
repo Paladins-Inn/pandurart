@@ -18,7 +18,6 @@
 package de.paladinsinn.pandurart.persistence.importers;
 
 
-import de.paladinsinn.pandurart.domain.api.integrations.RefreshTokenAuthentication;
 import jakarta.persistence.Embeddable;
 import lombok.AllArgsConstructor;
 import lombok.ToString;

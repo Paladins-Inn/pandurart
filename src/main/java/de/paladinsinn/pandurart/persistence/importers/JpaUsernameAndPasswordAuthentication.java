@@ -18,7 +18,6 @@
 package de.paladinsinn.pandurart.persistence.importers;
 
 
-import de.paladinsinn.pandurart.domain.api.integrations.ImporterAuthentication;
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;
 import jakarta.validation.constraints.NotBlank;

@@ -23,7 +23,6 @@ import de.paladinsinn.pandurart.domain.api.HasDisplayText;
 import de.paladinsinn.pandurart.domain.api.HasId;
 import de.paladinsinn.pandurart.domain.api.HasOwner;
 import de.paladinsinn.pandurart.domain.api.HasVersion;
-import de.paladinsinn.pandurart.domain.api.integrations.ImporterAuthentication;
 import de.paladinsinn.pandurart.domain.model.calendars.ICalCalendar;
 import org.eclipse.microprofile.openapi.annotations.media.Schema;
 import jakarta.annotation.Nullable;

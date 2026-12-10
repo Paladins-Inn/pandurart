@@ -1,5 +1,5 @@
-= Arc42 System Architecture
 include::partial$config.adoc[]
+= System Architecture {system}
 
 :note-caption: Abstract
 [NOTE]

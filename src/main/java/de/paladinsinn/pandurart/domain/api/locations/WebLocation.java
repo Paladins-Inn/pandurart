@@ -20,6 +20,7 @@ package de.paladinsinn.pandurart.domain.api.locations;
 
 import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
 import de.paladinsinn.pandurart.domain.model.locations.WebLocationImpl;
+import java.util.Set;
 
 /**
  *
@@ -29,4 +30,8 @@ import de.paladinsinn.pandurart.domain.model.locations.WebLocationImpl;
  */
 @JsonDeserialize(as = WebLocationImpl.class)
 public interface WebLocation extends Location {
+  /** Returns an empty set of children. */
+  default Set<Location> getChildren() {
+    return Set.of();
+  }
 }
