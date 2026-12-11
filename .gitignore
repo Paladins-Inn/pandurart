@@ -3,3 +3,4 @@ target/
 *.iml
 local.*
 !local.properties-example
+/node_modules/
