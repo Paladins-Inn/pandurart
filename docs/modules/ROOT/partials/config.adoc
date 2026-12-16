@@ -7,7 +7,6 @@
 :chapter-label: Chapter
 :icons: font
 :partnums:
-:toc: preamble
 :system: `pandurart`
 include::arc42:page$_02_architecture_constraints.include.adoc[]
 include::arc42:page$03_system_scope_and_context/_include.adoc[]
